@@ -2,7 +2,7 @@
 
 A video conferencing and collaboration tool that runs in the browser.
 
-**Live demo:** _add your Vercel link here_
+**Live demo:** https://linkup-video.vercel.app/
 
 ## Features
 - **Multi-user video calling** (up to 6 people, WebRTC mesh)
